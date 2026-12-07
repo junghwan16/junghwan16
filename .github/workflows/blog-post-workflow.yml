@@ -1,4 +1,4 @@
-name: Update latest Medium posts
+name: Update latest blog posts
 
 on:
   schedule:
@@ -15,6 +15,6 @@ jobs:
       - uses: actions/checkout@v7
       - uses: gautamkrishnar/blog-post-workflow@v1
         with:
-          feed_list: "https://medium.com/feed/@chotnt741"
+          feed_list: "https://junghwan16.github.io/posts/rss.xml"
           max_post_count: 3
           accept_header: "application/rss+xml, application/xml, text/xml, */*"
